@@ -1,9 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://brightgridworks.github.io/</loc>
-  </url>
-  <url>
-    <loc>https://brightgridworks.github.io/privacy.html</loc>
-  </url>
+  <url><loc>https://brightgridworks.github.io/</loc></url>
+  <url><loc>https://brightgridworks.github.io/blog/</loc></url>
+  <url><loc>https://brightgridworks.github.io/privacy.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/products/monthly-bookkeeping-spreadsheet.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/products/cleaning-business-spreadsheet.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/products/hair-stylist-spreadsheet.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/products/nail-salon-tracker-spreadsheet.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/products/bakery-order-tracker-spreadsheet.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/products/floral-quote-sheet.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/products/reseller-spreadsheet.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/products/crochet-business-planner-spreadsheet.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/products/couples-budget-spreadsheet.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/products/wedding-budget-spreadsheet.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/products/moving-checklist-spreadsheet.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/products/line-sheet-template.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/products/small-business-planner-printable.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/products/wedding-guest-list-workbook.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/products/quote-print-set-of-6.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/products/beach-wedding-invite-template.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/products/story-sequencing-cards.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/products/book-tasting-kit-printable.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/products/kids-picture-quiz-printable.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/blog/how-to-track-hair-stylist-income-and-expenses.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/blog/cleaning-business-profit-per-job.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/blog/nail-tech-income-tracker-deposits-refunds.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/blog/home-bakery-order-tracker-spreadsheet.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/blog/florist-quote-worksheet-stem-costs.html</loc></url>
+  <url><loc>https://brightgridworks.github.io/blog/reseller-profit-tracker-spreadsheet.html</loc></url>
 </urlset>

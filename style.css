@@ -404,3 +404,11 @@ nav a[aria-current="page"] {
     padding: 1.4rem 1.05rem 1.7rem;
   }
 }
+
+/* product + blog pages */
+.prod{padding:2rem 0}.prod img.hero-img{width:100%;max-width:34rem;border:1px solid var(--rule);background:var(--card)}
+.prod-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:2rem}@media(max-width:46rem){.prod-grid{grid-template-columns:1fr}}
+.thumbs{display:flex;gap:.5rem;margin-top:.6rem}.thumbs img{width:5.5rem;border:1px solid var(--rule)}
+.buy{display:flex;gap:.7rem;flex-wrap:wrap;margin:1rem 0}.prod h2{margin-top:1.4rem;font-size:1.15rem}
+.article{max-width:44rem;padding:2rem 0}.article h2{margin-top:1.8rem}.cta{border:1px solid var(--rule-strong);background:var(--card);padding:1rem 1.2rem;margin:1.6rem 0}
+.note{color:var(--muted);font-size:.9rem}
